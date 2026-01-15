@@ -1,0 +1,20 @@
+{
+  "Group": "me.sino",
+  "Name": "MachineCore",
+  "Version": "1.0.0",
+  "Description": "Description",
+  "Authors": [
+    {
+      "Name": "Elyjah Rodrigues",
+      "Email": "elyjah.f.rodrigues@gmail.com",
+      "Url": ""
+    }
+  ],
+  "Website": "",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
